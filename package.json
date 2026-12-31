@@ -39,7 +39,7 @@
         "globals": "^17.14.0",
         "grunt": "^1.6.3",
         "grunt-eslint": "^27.0.0",
-        "nodemailer": "^10.6.1",
+        "nodemailer": "^11.4.1",
         "nodemailer-v7": "npm:nodemailer@^7.0.13",
         "nodemailer-v8": "npm:nodemailer@^8.0.11",
         "nodemailer-v9": "npm:nodemailer@^9.1.1"
